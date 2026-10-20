@@ -5,7 +5,6 @@ import org.hibernate.boot.Metadata;
 import org.hibernate.boot.MetadataSources;
 import org.hibernate.boot.registry.StandardServiceRegistry;
 import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
-
 /**
  * HibernateUtil is a utility class that initializes and manages a singleton
  * instance of Hibernate {@link SessionFactory}.
