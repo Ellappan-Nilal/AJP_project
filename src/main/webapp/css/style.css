@@ -1,0 +1,88 @@
+:root {
+    --bg: #f5f1ea;
+    --panel: #fffdfb;
+    --primary: #8d6e63;
+    --primary-dark: #6d5149;
+    --secondary: #f0e4dc;
+    --text: #2d2a28;
+    --muted: #7a6f68;
+    --success: #4a7c59;
+    --danger: #b85c5c;
+}
+
+body {
+    background: linear-gradient(135deg, #f7f4f0 0%, #efe7e0 100%);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.auth-body {
+    background: linear-gradient(135deg, #f9f2ef 0%, #f3e6dd 100%);
+}
+
+.brand-title {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.auth-card {
+    width: min(100%, 480px);
+    border-radius: 22px;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.card {
+    border-radius: 18px;
+    border: 1px solid rgba(141, 110, 99, 0.14);
+    box-shadow: 0 10px 30px rgba(50, 38, 33, 0.08);
+}
+
+.diary-card {
+    background: var(--panel);
+    border: 1px solid rgba(141, 110, 99, 0.1);
+    border-radius: 16px;
+    padding: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.mood-badge {
+    display: inline-block;
+    padding: 0.34rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: var(--secondary);
+    color: var(--primary-dark);
+}
+
+.mood-Happy { background: #e6f4ea; color: #276d42; }
+.mood-Sad { background: #eef1ff; color: #4157b5; }
+.mood-Excited { background: #fff3d6; color: #8b5d00; }
+.mood-Angry { background: #fde7e7; color: #a13a3a; }
+.mood-Neutral { background: #f0ece9; color: #6a5a54; }
+
+.summary-box {
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f9f3ee, #f1eae4);
+    border: 1px solid rgba(141, 110, 99, 0.12);
+    padding: 1rem;
+}
+
+a { text-decoration: none; }
+
+textarea.form-control {
+    min-height: 180px;
+}
+
+.empty-state {
+    border: 2px dashed rgba(141,110,99,.25);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    color: var(--muted);
+    background: rgba(255,255,255,.45);
+}
