@@ -1,0 +1,86 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMQ3kl4yS7OAXRfU1BxQ1LP",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Ellappan-Nilal/AJP_project/blob/main/Numpy.txt\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1. Create a NumPy array containing numbers from 1 to 10.\n",
+        "2. Create a NumPy array of 10 zeros.\n",
+        "3. Create a NumPy array of 10 ones.\n",
+        "4. Create an array of even numbers between 1 and 50.\n",
+        "5. Convert a Python list into a NumPy array.\n",
+        "6. Create a 3×3 matrix containing numbers from 1 to 9.\n",
+        "7. Create a NumPy array containing 10 random integers between 1 and 100.\n",
+        "8. Create an array of 10 equally spaced numbers between 0 and 100.\n",
+        "9. Find the shape, size, dimension, and datatype of a NumPy array.\n",
+        "10. Convert a 1D array into a 3×3 matrix.\n",
+        "11. Add two NumPy arrays element-wise.\n",
+        "12. Subtract two NumPy arrays element-wise.\n",
+        "13. Multiply two NumPy arrays element-wise.\n",
+        "14. Divide two NumPy arrays element-wise.\n",
+        "15. Find the square of every element in an array.\n",
+        "16. Find the square root of every element in an array.\n",
+        "17. Find the maximum and minimum values in an array.\n",
+        "18. Calculate the sum and average of all array elements.\n",
+        "19. Find the median and standard deviation of an array.\n",
+        "20. Sort a NumPy array in ascending and descending order.\n",
+        "21. Extract the first and last elements from an array.\n",
+        "22. Extract the first five elements of an array.\n",
+        "23. Reverse a NumPy array.\n",
+        "24. Extract elements from index 2 to index 7.\n",
+        "25. Extract the first row of a 3×3 matrix.\n",
+        "26. Extract the last column of a 3×3 matrix.\n",
+        "27. Extract the middle element of a 3×3 matrix.\n",
+        "28. Replace all even numbers in an array with zero.\n",
+        "29. Extract all elements greater than 50 from an array.\n",
+        "30. Find the indexes of all elements greater than 25.\n",
+        "31. Create a 4×4 identity matrix.\n",
+        "32. Transpose a 3×3 matrix.\n",
+        "33. Reshape a 1D array of 12 elements into a 3×4 matrix.\n",
+        "34. Join two NumPy arrays using concatenation.\n",
+        "35. Split an array into three equal parts.\n",
+        "36. Find unique elements from an array containing duplicate values.\n",
+        "37. Count how many times each unique value appears in an array.\n",
+        "38. Calculate row-wise and column-wise sums of a matrix.\n",
+        "39. Find the element-wise maximum between two arrays."
+      ],
+      "metadata": {
+        "id": "0n6Gl8_qXoL8"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "GYU-WN3oXrPP"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
